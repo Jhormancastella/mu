@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad | Zupreme Mu Season 21</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= ENCABEZADO ================= -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Zupreme S21</a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                    <li><a href="ranking.html">Ranking</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="descargas.html">Descargas</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <span class="server-time" id="server-time">--:--:--</span>
+                <button class="btn btn-outline" id="btn-login">Iniciar Sesión</button>
+                <button class="btn btn-primary">Jugar Ahora</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO COMUNIDAD ================= -->
+    <section class="hero" style="text-align: left; max-width: 1280px;">
+        <h1 style="text-align: left;">Comunidad Zupreme Mu</h1>
+        <p style="text-align: left; margin-bottom: 0;">Únete a más de 50,000 jugadores. Comparte, compite y haz amigos en nuestra comunidad oficial.</p>
+    </section>
+
+    <!-- ================= COMUNIDAD ================= -->
+    <div class="main-grid" style="grid-template-columns: 1fr; max-width: 1280px;">
+        <div>
+            <!-- Redes Sociales Principales -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>📱 Redes Sociales Oficiales</h2>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+                    <a href="#" class="social-btn" style="padding: 1.5rem; font-size: 1rem; background: linear-gradient(135deg, #5865F2 0%, #4752C4 100%); border-color: transparent; color: white;" id="discord">
+                        <span style="font-size: 1.5rem;">💬</span>
+                        <div>
+                            <div style="font-weight: 700;">Discord Principal</div>
+                            <small style="opacity: 0.8;">12,450 miembros • Activo 24/7</small>
+                        </div>
+                    </a>
+
+                    <a href="#" class="social-btn" style="padding: 1.5rem; font-size: 1rem; background: linear-gradient(135deg, #E1306C 0%, #FD1D1D 50%, #F77737 100%); border-color: transparent; color: white;" id="instagram">
+                        <span style="font-size: 1.5rem;">📷</span>
+                        <div>
+                            <div style="font-weight: 700;">Instagram</div>
+                            <small style="opacity: 0.8;">8,230 seguidores • Screenshots & Events</small>
+                        </div>
+                    </a>
+
+                    <a href="#" class="social-btn" style="padding: 1.5rem; font-size: 1rem; background: linear-gradient(135deg, #1877F2 0%, #0D65D9 100%); border-color: transparent; color: white;" id="facebook">
+                        <span style="font-size: 1.5rem;">📘</span>
+                        <div>
+                            <div style="font-weight: 700;">Facebook</div>
+                            <small style="opacity: 0.8;">15,670 seguidores • Anuncios oficiales</small>
+                        </div>
+                    </a>
+
+                    <a href="#" class="social-btn" style="padding: 1.5rem; font-size: 1rem; background: linear-gradient(135deg, #5865F2 0%, #4752C4 100%); border-color: transparent; color: white;" id="discord2">
+                        <span style="font-size: 1.5rem;">🎮</span>
+                        <div>
+                            <div style="font-weight: 700;">Discord Trading</div>
+                            <small style="opacity: 0.8;">5,120 miembros • Trade & Market</small>
+                        </div>
+                    </a>
+
+                    <a href="#" class="social-btn" style="padding: 1.5rem; font-size: 1rem; background: linear-gradient(135deg, #FF0000 0%, #CC0000 100%); border-color: transparent; color: white;">
+                        <span style="font-size: 1.5rem;">📺</span>
+                        <div>
+                            <div style="font-weight: 700;">YouTube</div>
+                            <small style="opacity: 0.8;">3,450 suscriptores • Guías & Gameplay</small>
+                        </div>
+                    </a>
+
+                    <a href="#" class="social-btn" style="padding: 1.5rem; font-size: 1rem; background: linear-gradient(135deg, #1DA1F2 0%, #0D8BD9 100%); border-color: transparent; color: white;">
+                        <span style="font-size: 1.5rem;">🐦</span>
+                        <div>
+                            <div style="font-weight: 700;">Twitter / X</div>
+                            <small style="opacity: 0.8;">2,890 seguidores • Updates rápidos</small>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Estadísticas de la Comunidad -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>📊 Estadísticas de la Comunidad</h2>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; text-align: center;">
+                    <div class="rate-card">
+                        <strong style="font-size: 2.5rem; color: var(--accent-gold);">52,340</strong>
+                        <span style="display: block; margin-top: 0.5rem;">Cuentas Registradas</span>
+                    </div>
+                    <div class="rate-card">
+                        <strong style="font-size: 2.5rem; color: var(--accent-gold);">1,240</strong>
+                        <span style="display: block; margin-top: 0.5rem;">Jugadores en Línea</span>
+                    </div>
+                    <div class="rate-card">
+                        <strong style="font-size: 2.5rem; color: var(--accent-gold);">847</strong>
+                        <span style="display: block; margin-top: 0.5rem;">Guilds Activas</span>
+                    </div>
+                    <div class="rate-card">
+                        <strong style="font-size: 2.5rem; color: var(--accent-gold);">12,450</strong>
+                        <span style="display: block; margin-top: 0.5rem;">Miembros en Discord</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Top Guilds -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>🏰 Top Guilds de la Comunidad</h2>
+                    <a href="ranking.html#clans" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.3rem 0.6rem;">Ver Ranking Completo</a>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+                    <div class="rate-card" style="border-left: 4px solid var(--accent-gold);">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <div>
+                                <div style="font-weight: 700; color: var(--accent-gold);">⚑ IMPERIO</div>
+                                <small style="color: var(--text-muted);">Master: CRISTAL</small>
+                            </div>
+                            <span class="rank-num rank-1">1</span>
+                        </div>
+                        <div style="display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                            <span>👥 48/50</span>
+                            <span>⭐ 12,450 pts</span>
+                        </div>
+                        <div style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--status-online);">🏰 Castle Holder</div>
+                    </div>
+
+                    <div class="rate-card" style="border-left: 4px solid #9ca3af;">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <div>
+                                <div style="font-weight: 700; color: #e5e7eb;">⚑ IMFI</div>
+                                <small style="color: var(--text-muted);">Master: xkayx</small>
+                            </div>
+                            <span class="rank-num rank-2">2</span>
+                        </div>
+                        <div style="display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                            <span>👥 45/50</span>
+                            <span>⭐ 11,230 pts</span>
+                        </div>
+                        <div style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--status-danger);">⚔️ Atacando Castle</div>
+                    </div>
+
+                    <div class="rate-card" style="border-left: 4px solid #f59e0b;">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <div>
+                                <div style="font-weight: 700; color: #f59e0b;">⚑ HOLLAND</div>
+                                <small style="color: var(--text-muted);">Master: †»ARIEL«†</small>
+                            </div>
+                            <span class="rank-num rank-3">3</span>
+                        </div>
+                        <div style="display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                            <span>👥 42/50</span>
+                            <span>⭐ 9,870 pts</span>
+                        </div>
+                        <div style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--text-muted);">Neutral</div>
+                    </div>
+
+                    <div class="rate-card">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <div>
+                                <div style="font-weight: 700;">⚑ LEGENDS</div>
+                                <small style="color: var(--text-muted);">Master: DarkEduard</small>
+                            </div>
+                            <span class="rank-num">4</span>
+                        </div>
+                        <div style="display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                            <span>👥 38/50</span>
+                            <span>⭐ 7,650 pts</span>
+                        </div>
+                    </div>
+
+                    <div class="rate-card">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <div>
+                                <div style="font-weight: 700;">⚑ ELITE</div>
+                                <small style="color: var(--text-muted);">Master: polars</small>
+                            </div>
+                            <span class="rank-num">5</span>
+                        </div>
+                        <div style="display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                            <span>👥 35/50</span>
+                            <span>⭐ 6,420 pts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Galería de Screenshots -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>📸 Galería de la Comunidad</h2>
+                    <a href="#" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.3rem 0.6rem;">Ver Galería Completa</a>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <div class="rate-card" style="padding: 0; overflow: hidden; aspect-ratio: 16/10;">
+                        <div style="background: linear-gradient(135deg, #1c2230 0%, #0b0d11 100%); height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--text-muted);">
+                            <span style="font-size: 3rem;">🏰</span>
+                            <p style="margin-top: 0.5rem;">Castle Siege Victorioso</p>
+                            <small>Por: IMPERIO • 28/11</small>
+                        </div>
+                    </div>
+                    <div class="rate-card" style="padding: 0; overflow: hidden; aspect-ratio: 16/10;">
+                        <div style="background: linear-gradient(135deg, #2d1b3d 0%, #0b0d11 100%); height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--text-muted);">
+                            <span style="font-size: 3rem;">🐉</span>
+                            <p style="margin-top: 0.5rem;">Frost Dragon Montura</p>
+                            <small>Por: DarkSoul • 15/12</small>
+                        </div>
+                    </div>
+                    <div class="rate-card" style="padding: 0; overflow: hidden; aspect-ratio: 16/10;">
+                        <div style="background: linear-gradient(135deg, #1a2d1a 0%, #0b0d11 100%); height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--text-muted);">
+                            <span style="font-size: 3rem;">⚔️</span>
+                            <p style="margin-top: 0.5rem;">Duelo 1v1 Final</p>
+                            <small>Por: polars vs HITLER • 20/11</small>
+                        </div>
+                    </div>
+                    <div class="rate-card" style="padding: 0; overflow: hidden; aspect-ratio: 16/10;">
+                        <div style="background: linear-gradient(135deg, #2d2a1b 0%, #0b0d11 100%); height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--text-muted);">
+                            <span style="font-size: 3rem;">💎</span>
+                            <p style="margin-top: 0.5rem;">Set Glacial Completo</p>
+                            <small>Por: ElfMaster • 18/12</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soporte y FAQ -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>🆘 Soporte y Preguntas Frecuentes</h2>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+                    <a href="#" class="rate-card" style="padding: 1.2rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div style="font-size: 2rem;">🎫</div>
+                            <div>
+                                <h4 style="margin-bottom: 0.3rem;">Crear Ticket de Soporte</h4>
+                                <p style="color: var(--text-muted); font-size: 0.85rem;">Reporta bugs, problemas de cuenta, pagos o denuncias. Respuesta en < 24h.</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="#" class="rate-card" style="padding: 1.2rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div style="font-size: 2rem;">❓</div>
+                            <div>
+                                <h4 style="margin-bottom: 0.3rem;">Preguntas Frecuentes (FAQ)</h4>
+                                <p style="color: var(--text-muted); font-size: 0.85rem;">Instalación, conexión, clases, eventos, comercio, reglas y más.</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="#" class="rate-card" style="padding: 1.2rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div style="font-size: 2rem;">📜</div>
+                            <div>
+                                <h4 style="margin-bottom: 0.3rem;">Reglas del Servidor</h4>
+                                <p style="color: var(--text-muted); font-size: 0.85rem;">Código de conducta, reglas de PvP, comercio, multicuenta y sanciones.</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="#" class="rate-card" style="padding: 1.2rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div style="font-size: 2rem;">💰</div>
+                            <div>
+                                <h4 style="margin-bottom: 0.3rem;">Tienda y Donaciones</h4>
+                                <p style="color: var(--text-muted); font-size: 0.85rem;">Métodos de pago, paquetes, créditos, beneficios VIP y recompensas.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Staff -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>👑 Staff del Servidor</h2>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <div class="rate-card" style="text-align: center; padding: 1.5rem;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-gold) 0%, #b8962e 100%); margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem;">👑</div>
+                        <h4 style="color: var(--accent-gold);">Fundador</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem;">ZupremeAdmin</p>
+                    </div>
+                    <div class="rate-card" style="text-align: center; padding: 1.5rem;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem;">🛡️</div>
+                        <h4 style="color: #ef4444;">Admin Principal</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem;">DarkLord_S21</p>
+                    </div>
+                    <div class="rate-card" style="text-align: center; padding: 1.5rem;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem;">⚙️</div>
+                        <h4 style="color: #3b82f6;">Dev / SysAdmin</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem;">CodeMaster</p>
+                    </div>
+                    <div class="rate_card" style="text-align: center; padding: 1.5rem;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #10b981 0%, #059669 100%); margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem;">📢</div>
+                        <h4 style="color: #10b981;">Community Manager</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem;">MuEvents_CM</p>
+                    </div>
+                    <div class="rate_card" style="text-align: center; padding: 1.5rem;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%); margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem;">🎮</div>
+                        <h4 style="color: #8b5cf6;">Game Masters (5)</h4>
+                        <p style="color: var(--text-muted); font-size: 0.85rem;">Eventos, Soporte, Moderación</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL INICIO DE SESIÓN ================= -->
+    <div class="modal-overlay" id="modal-login">
+        <div class="modal">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem; color: var(--accent-gold); text-align: center;">Iniciar Sesión</h2>
+            
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="login-username">Usuario / Correo</label>
+                    <input type="text" id="login-username" name="username" placeholder="Tu nombre de usuario" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" name="password" placeholder="Tu contraseña" required autocomplete="current-password">
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Ingresar</button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                ¿No tienes cuenta? <a href="registro.html" style="color: var(--accent-gold);">Regístrate aquí</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer>
+        <p>© 2026 Zupreme Mu — Todos los derechos reservados. Mu Online es propiedad de Webzen Inc.</p>
+        <div class="footer-links">
+            <a href="#">Términos de Servicio</a> · 
+            <a href="#">Política de Privacidad</a> · 
+            <a href="#">Soporte</a>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

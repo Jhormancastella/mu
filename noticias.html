@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias | Zupreme Mu Season 21</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= ENCABEZADO ================= -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Zupreme S21</a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                    <li><a href="ranking.html">Ranking</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="descargas.html">Descargas</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <span class="server-time" id="server-time">--:--:--</span>
+                <button class="btn btn-outline" id="btn-login">Iniciar Sesión</button>
+                <button class="btn btn-primary">Jugar Ahora</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO NOTICIAS ================= -->
+    <section class="hero" style="text-align: left; max-width: 900px;">
+        <h1 style="text-align: left;">Noticias y Anuncios</h1>
+        <p style="text-align: left; margin-bottom: 0;">Mantente al día con las últimas novedades, actualizaciones y eventos del servidor.</p>
+    </section>
+
+    <!-- ================= LISTA DE NOTICIAS ================= -->
+    <div class="main-grid" style="grid-template-columns: 1fr; max-width: 900px;">
+        <div>
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>Últimas Publicaciones</h2>
+                </div>
+                
+                <article class="news-item" style="padding: 1.5rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag">Actualización</span>
+                        <span class="news-tag" style="background: rgba(16, 185, 129, 0.15); color: var(--status-online);">Parche</span>
+                    </div>
+                    <h3 style="font-size: 1.3rem; color: var(--text-main);">Versión 21.3 - Balance de Clases y Nuevos Items</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">Se ha aplicado un balance general a todas las clases. Los Dark Wizard reciben un aumento del 15% en daño de habilidades, mientras que los Magic Gladiator ven reducido su cooldown en un 10%. Se añaden 12 nuevos items majestuosos y 5 conjuntos exclusivos de temporada.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 29/11/2026</span>
+                        <span>👤 Admin</span>
+                        <span>👁 1,234 vistas</span>
+                    </div>
+                </article>
+
+                <article class="news-item" style="padding: 1.5rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag">Evento</span>
+                        <span class="news-tag" style="background: rgba(239, 68, 68, 0.15); color: var(--status-danger);">Temporal</span>
+                    </div>
+                    <h3 style="font-size: 1.3rem; color: var(--text-main);">Evento de Invierno: "Frost Kingdom"</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">Del 15 de diciembre al 15 de enero, el mapa de Lorencia se transforma en el Reino de la Escarcha. Derrota al Rey Helado para obtener la montura exclusiva "Frost Dragon" y el set "Glacial Armor". Drops dobles en todos los bosses de evento.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 15/12/2026</span>
+                        <span>👤 Event Team</span>
+                        <span>👁 3,456 vistas</span>
+                    </div>
+                </article>
+
+                <article class="news-item" style="padding: 1.5rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag">Nuevo</span>
+                    </div>
+                    <h3 style="font-size: 1.3rem; color: var(--text-main);">Nuevos Guardianes Disponibles</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">Se han añadido 3 nuevos Guardianes a la tienda premium: Guardian of Light (aumento de EXP +50%), Guardian of Wealth (aumento de Drop +30%) y Guardian of War (daño +25% en PvP). Cada uno con efectos visuales únicos.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 08/08/2026</span>
+                        <span>👤 Dev Team</span>
+                        <span>👁 892 vistas</span>
+                    </div>
+                </article>
+
+                <article class="news-item" style="padding: 1.5rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag">Mantenimiento</span>
+                    </div>
+                    <h3 style="font-size: 1.3rem; color: var(--text-main);">Mantenimiento Programado - 03/12/2026</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">El servidor estará fuera de línea el 03/12/2026 de 04:00 a 07:00 (GMT-5) para mantenimiento de base de datos, optimización de consultas y aplicación de hotfixes menores. Se recomienda desconectarse antes de la hora indicada.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 01/12/2026</span>
+                        <span>👤 SysAdmin</span>
+                        <span>👁 567 vistas</span>
+                    </div>
+                </article>
+
+                <article class="news-item" style="padding: 1.5rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag">Comunidad</span>
+                    </div>
+                    <h3 style="font-size: 1.3rem; color: var(--text-main);">Ganadores del Concurso de Screenshots S21</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">¡Felicitaciones a los ganadores! 1er lugar: "DarkSoul" - 5000 Credits + Título exclusivo. 2do lugar: "ElfMaster" - 3000 Credits. 3er lugar: "BK_Tank" - 2000 Credits. Las capturas ganadoras se muestran en la galería de la comunidad.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 20/11/2026</span>
+                        <span>👤 CM Team</span>
+                        <span>👁 2,103 vistas</span>
+                    </div>
+                </article>
+
+                <article class="news-item" style="padding: 1.5rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag">Seguridad</span>
+                    </div>
+                    <h3 style="font-size: 1.3rem; color: var(--text-main);">Nuevo Sistema Anti-Cheat Implementado</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">Se ha desplegado un sistema anti-cheat de nueva generación que detecta speedhacks, auto-clickers y modificaciones de memoria en tiempo real. Las sanciones son automáticas y permanentes. Juega limpio.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 12/11/2026</span>
+                        <span>👤 Security</span>
+                        <span>👁 4,789 vistas</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Paginación -->
+            <div style="display: flex; justify-content: center; gap: 0.5rem; margin-top: 1.5rem;">
+                <button class="btn btn-primary">1</button>
+                <button class="btn btn-outline">2</button>
+                <button class="btn btn-outline">3</button>
+                <button class="btn btn-outline">→</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL INICIO DE SESIÓN ================= -->
+    <div class="modal-overlay" id="modal-login">
+        <div class="modal">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem; color: var(--accent-gold); text-align: center;">Iniciar Sesión</h2>
+            
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="login-username">Usuario / Correo</label>
+                    <input type="text" id="login-username" name="username" placeholder="Tu nombre de usuario" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" name="password" placeholder="Tu contraseña" required autocomplete="current-password">
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Ingresar</button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                ¿No tienes cuenta? <a href="registro.html" style="color: var(--accent-gold);">Regístrate aquí</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer>
+        <p>© 2026 Zupreme Mu — Todos los derechos reservados. Mu Online es propiedad de Webzen Inc.</p>
+        <div class="footer-links">
+            <a href="#">Términos de Servicio</a> · 
+            <a href="#">Política de Privacidad</a> · 
+            <a href="#">Soporte</a>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

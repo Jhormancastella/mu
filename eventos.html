@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos | Zupreme Mu Season 21</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= ENCABEZADO ================= -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Zupreme S21</a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                    <li><a href="ranking.html">Ranking</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="descargas.html">Descargas</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <span class="server-time" id="server-time">--:--:--</span>
+                <button class="btn btn-outline" id="btn-login">Iniciar Sesión</button>
+                <button class="btn btn-primary">Jugar Ahora</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO EVENTOS ================= -->
+    <section class="hero" style="text-align: left; max-width: 1280px;">
+        <h1 style="text-align: left;">⚔️ Eventos del Servidor</h1>
+        <p style="text-align: left; margin-bottom: 0;">Participa en eventos automáticos y programados para ganar recompensas exclusivas.</p>
+    </section>
+
+    <!-- ================= EVENTOS ================= -->
+    <div class="main-grid" style="grid-template-columns: 1fr; max-width: 1280px;">
+        <div>
+            <!-- Eventos Automáticos -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>⏰ Eventos Automáticos</h2>
+                </div>
+                
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+                        <div>
+                            <h3 style="font-size: 1.1rem;">🩸 Blood Castle</h3>
+                            <p style="color: var(--text-muted); font-size: 0.85rem;">Entrada: Nivel 150+ | Mapas: 1-7 | Recompensa: Jewel of Bless, Soul, Life, Creation</p>
+                        </div>
+                        <span class="timer" id="timer-blood" style="font-size: 1.2rem;">00:18:57</span>
+                    </div>
+                    <div style="display: flex; gap: 1rem; font-size: 0.8rem; color: var(--text-muted); flex-wrap: wrap;">
+                        <span>📍 Lorencia (150, 120)</span>
+                        <span>⏱ Cada 2 horas</span>
+                        <span>👥 Máx. 20 jugadores</span>
+                    </div>
+                </div>
+
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+                        <div>
+                            <h3 style="font-size: 1.1rem;">🏰 Chaos Castle</h3>
+                            <p style="color: var(--text-muted); font-size: 0.85rem;">Entrada: Nivel 200+ | Mapas: 1-6 | Recompensa: Jewel of Guardian, Harmony, Chaos Weapon</p>
+                        </div>
+                        <span class="timer" id="timer-chaos" style="font-size: 1.2rem;">13:36:57</span>
+                    </div>
+                    <div style="display: flex; gap: 1rem; font-size: 0.8rem; color: var(--text-muted); flex-wrap: wrap;">
+                        <span>📍 Noria (180, 100)</span>
+                        <span>⏱ Cada 3 horas</span>
+                        <span>👥 Máx. 30 jugadores</span>
+                    </div>
+                </div>
+
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+                        <div>
+                            <h3 style="font-size: 1.1rem;">👑 Devil Square</h3>
+                            <p style="color: var(--text-muted); font-size: 0.85rem;">Entrada: Nivel 100+ | 7 Rondas | Recompensa: Jewel of Life, Creation, Bundle Packs</p>
+                        </div>
+                        <span class="timer" style="font-size: 1.2rem;">45:23</span>
+                    </div>
+                    <div style="display: flex; gap: 1rem; font-size: 0.8rem; color: var(--text-muted); flex-wrap: wrap;">
+                        <span>📍 Devias (190, 40)</span>
+                        <span>⏱ Cada 1.5 horas</span>
+                        <span>👥 Máx. 15 jugadores</span>
+                    </div>
+                </div>
+
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+                        <div>
+                            <h3 style="font-size: 1.1rem;">💎 Illusion Temple</h3>
+                            <p style="color: var(--text-muted); font-size: 0.85rem;">Entrada: Nivel 250+ | PvP por equipos | Recompensa: Jewel of Harmony, Ancient Items</p>
+                        </div>
+                        <span class="timer" style="font-size: 1.2rem;">01:12:34</span>
+                    </div>
+                    <div style="display: flex; gap: 1rem; font-size: 0.8rem; color: var(--text-muted); flex-wrap: wrap;">
+                        <span>📍 Atlas (50, 50)</span>
+                        <span>⏱ Cada 4 horas</span>
+                        <span>👥 10v10</span>
+                    </div>
+                </div>
+
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+                        <div>
+                            <h3 style="font-size: 1.1rem;">🐉 Imperial Guardian</h3>
+                            <p style="color: var(--text-muted); font-size: 0.85rem;">Boss Raid | Requiere Party | Recompensa: Excellent Items, Socket Items, Jewels</p>
+                        </div>
+                        <span class="timer" style="font-size: 1.2rem;">03:45:12</span>
+                    </div>
+                    <div style="display: flex; gap: 1rem; font-size: 0.8rem; color: var(--text-muted); flex-wrap: wrap;">
+                        <span>📍 Tarkan (50, 50)</span>
+                        <span>⏱ Cada 6 horas</span>
+                        <span>👥 Party de 5</span>
+                    </div>
+                </div>
+
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem;">
+                    <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+                        <div>
+                            <h3 style="font-size: 1.1rem;">🏰 Castle Siege</h3>
+                            <p style="color: var(--text-muted); font-size: 0.85rem;">Guerra de Guilds por el Castillo | Recompensa: Impuestos, Título de Lord, Items Exclusivos</p>
+                        </div>
+                        <span class="timer" style="font-size: 1.2rem; background: rgba(239, 68, 68, 0.1); color: var(--status-danger);">Sábado 20:00</span>
+                    </div>
+                    <div style="display: flex; gap: 1rem; font-size: 0.8rem; color: var(--text-muted); flex-wrap: wrap;">
+                        <span>📍 Castle Zone</span>
+                        <span>⏱ Semanal (Sábados)</span>
+                        <span>👥 Guild vs Guild</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eventos Especiales -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>⭐ Eventos Especiales Activos</h2>
+                </div>
+                
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem; border-left: 3px solid var(--accent-gold);">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag" style="background: rgba(239, 68, 68, 0.15); color: var(--status-danger);">ACTIVO</span>
+                        <span class="news-tag">Temporal</span>
+                    </div>
+                    <h3 style="font-size: 1.1rem;">❄️ Frost Kingdom - Evento de Invierno</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">Del 15 de diciembre al 15 de enero. Lorencia se transforma en un reino helado. Derrota al Frost King para obtener montura exclusiva Frost Dragon y set Glacial Armor. Drops x2 en bosses de evento.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 15/12 - 15/01</span>
+                        <span>🎁 Recompensas únicas</span>
+                    </div>
+                </div>
+
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem; border-left: 3px solid var(--status-online);">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag" style="background: rgba(16, 185, 129, 0.15); color: var(--status-online);">PRÓXIMO</span>
+                        <span class="news-tag">Comunitario</span>
+                    </div>
+                    <h3 style="font-size: 1.1rem;">📸 Concurso Screenshots Navideños</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">Toma la mejor captura en el mapa de Frost Kingdom. Premios: 1ro - 10,000 Credits + Título "Winter Photographer", 2do - 5,000 Credits, 3ro - 3,000 Credits. Envía en #screenshots del Discord.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 20/12 - 05/01</span>
+                        <span>🏆 Premios en Credits</span>
+                    </div>
+                </div>
+
+                <div class="event-item" style="padding: 1.2rem; flex-direction: column; align-items: flex-start; gap: 0.8rem; border-left: 3px solid #8b5cf6;">
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <span class="news-tag" style="background: rgba(139, 92, 246, 0.15); color: #a78bfa;">ANUNCIADO</span>
+                        <span class="news-tag">PvP</span>
+                    </div>
+                    <h3 style="font-size: 1.1rem;">⚔️ Torneo 1v1 Season 21</h3>
+                    <p style="color: var(--text-muted); line-height: 1.7;">Torneo de duelos 1v1 eliminatorio. Inscripciones abiertas del 01/01 al 10/01. Fase de grupos 15/01, playoffs 20/01, gran final 25/01. Premio total: 50,000 Credits + Items Exclusivos.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                        <span>📅 Inscripciones: 01-10/01</span>
+                        <span>💰 50,000 Credits</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recompensas -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>🎁 Recompensas por Participación</h2>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <div class="rate-card" style="text-align: center;">
+                        <span style="font-size: 2rem;">🩸</span>
+                        <div style="margin-top: 0.5rem; font-weight: 600;">Blood Castle</div>
+                        <small style="color: var(--text-muted);">Jewel of Bless/Soul/Life/Creation</small>
+                    </div>
+                    <div class="rate-card" style="text-align: center;">
+                        <span style="font-size: 2rem;">🏰</span>
+                        <div style="margin-top: 0.5rem; font-weight: 600;">Chaos Castle</div>
+                        <small style="color: var(--text-muted);">Jewel of Guardian/Harmony, Chaos Weapon</small>
+                    </div>
+                    <div class="rate-card" style="text-align: center;">
+                        <span style="font-size: 2rem;">👑</span>
+                        <div style="margin-top: 0.5rem; font-weight: 600;">Devil Square</div>
+                        <small style="color: var(--text-muted);">Jewel of Life/Creation, Bundles</small>
+                    </div>
+                    <div class="rate-card" style="text-align: center;">
+                        <span style="font-size: 2rem;">💎</span>
+                        <div style="margin-top: 0.5rem; font-weight: 600;">Illusion Temple</div>
+                        <small style="color: var(--text-muted);">Ancient Items, Jewel of Harmony</small>
+                    </div>
+                    <div class="rate-card" style="text-align: center;">
+                        <span style="font-size: 2rem;">🐉</span>
+                        <div style="margin-top: 0.5rem; font-weight: 600;">Imperial Guardian</div>
+                        <small style="color: var(--text-muted);">Excellent/Socket Items, Jewels</small>
+                    </div>
+                    <div class="rate-card" style="text-align: center;">
+                        <span style="font-size: 2rem;">🏰</span>
+                        <div style="margin-top: 0.5rem; font-weight: 600;">Castle Siege</div>
+                        <small style="color: var(--text-muted);">Impuestos, Título Lord, Items Exclusivos</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL INICIO DE SESIÓN ================= -->
+    <div class="modal-overlay" id="modal-login">
+        <div class="modal">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem; color: var(--accent-gold); text-align: center;">Iniciar Sesión</h2>
+            
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="login-username">Usuario / Correo</label>
+                    <input type="text" id="login-username" name="username" placeholder="Tu nombre de usuario" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" name="password" placeholder="Tu contraseña" required autocomplete="current-password">
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Ingresar</button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                ¿No tienes cuenta? <a href="registro.html" style="color: var(--accent-gold);">Regístrate aquí</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer>
+        <p>© 2026 Zupreme Mu — Todos los derechos reservados. Mu Online es propiedad de Webzen Inc.</p>
+        <div class="footer-links">
+            <a href="#">Términos de Servicio</a> · 
+            <a href="#">Política de Privacidad</a> · 
+            <a href="#">Soporte</a>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

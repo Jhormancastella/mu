@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi cuenta | Zupreme Mu Season 21</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="account-page">
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Zupreme S21</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                    <li><a href="ranking.html">Ranking</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="descargas.html">Descargas</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <span class="server-time" id="server-time">--:--:--</span>
+                <button class="btn btn-outline" id="account-logout" type="button">Cerrar sesión</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="account-layout" id="profile-page">
+        <aside class="account-menu">
+            <div class="account-menu-heading">
+                <span class="account-menu-mark">Z</span>
+                <div>
+                    <strong>Mi cuenta</strong>
+                    <small id="account-menu-username">Cargando perfil...</small>
+                </div>
+            </div>
+            <nav aria-label="Secciones de la cuenta">
+                <button class="account-menu-link tab-btn active" type="button" data-tab="account-overview"><span class="account-menu-icon" aria-hidden="true">⌂</span><span>Resumen</span></button>
+                <button class="account-menu-link tab-btn" type="button" data-tab="account-profile"><span class="account-menu-icon" aria-hidden="true">♙</span><span>Mi perfil</span></button>
+                <button class="account-menu-link tab-btn" type="button" data-tab="account-membership"><span class="account-menu-icon" aria-hidden="true">♕</span><span>Membresía</span></button>
+                <button class="account-menu-link tab-btn" type="button" data-tab="account-purchases"><span class="account-menu-icon" aria-hidden="true">▤</span><span>Compras</span></button>
+                <button class="account-menu-link tab-btn" type="button" data-tab="account-security"><span class="account-menu-icon" aria-hidden="true">◇</span><span>Seguridad</span></button>
+            </nav>
+            <div class="account-menu-divider"></div>
+            <a class="account-menu-link" href="descargas.html"><span class="account-menu-icon" aria-hidden="true">⇩</span><span>Descargas</span></a>
+            <a class="account-menu-link" href="ranking.html"><span class="account-menu-icon" aria-hidden="true">♛</span><span>Ranking</span></a>
+            <a class="account-menu-link" href="comunidad.html"><span class="account-menu-icon" aria-hidden="true">＋</span><span>Comunidad</span></a>
+        </aside>
+
+        <section class="account-main-column">
+            <section class="account-hero">
+                <div class="account-hero-copy">
+                    <span class="account-kicker">CENTRO DE CUENTA</span>
+                    <h1>Bienvenido, <span id="account-hero-username">...</span></h1>
+                    <p>Administra tu cuenta y prepárate para volver a Lorencia.</p>
+                    <div class="account-hero-badges">
+                        <span class="account-badge">✦ Temporada 21</span>
+                        <span class="account-badge account-online"><span></span> Cuenta activa</span>
+                    </div>
+                </div>
+                <div class="account-avatar" id="account-avatar" aria-hidden="true">Z</div>
+            </section>
+
+            <div class="account-stats-grid">
+                <article class="account-stat-card">
+                    <span class="account-stat-icon">♙</span>
+                    <div><small>Personajes</small><strong>0</strong><span>Sin personajes vinculados</span></div>
+                </article>
+                <article class="account-stat-card">
+                    <span class="account-stat-icon">◈</span>
+                    <div><small>Saldo de tienda</small><strong>0 <small>Credits</small></strong><span>Saldo de demostración</span></div>
+                </article>
+                <article class="account-stat-card">
+                    <span class="account-stat-icon">♕</span>
+                    <div><small>Membresía</small><strong>Normal</strong><span>Plan actual</span></div>
+                </article>
+            </div>
+
+            <nav class="account-tabs" aria-label="Pestañas de cuenta">
+                <button class="account-tab tab-btn active" type="button" data-tab="account-overview">Resumen</button>
+                <button class="account-tab tab-btn" type="button" data-tab="account-profile">Perfil</button>
+                <button class="account-tab tab-btn" type="button" data-tab="account-membership">Membresía</button>
+                <button class="account-tab tab-btn" type="button" data-tab="account-purchases">Movimientos</button>
+                <button class="account-tab tab-btn" type="button" data-tab="account-security">Seguridad</button>
+            </nav>
+
+            <section class="account-panel tab-content active" id="account-overview">
+                <div class="account-panel-heading">
+                    <div><span class="account-kicker">TU ESPACIO</span><h2>Resumen de cuenta</h2></div>
+                    <span class="account-private">◇ Privado</span>
+                </div>
+                <div class="account-detail-grid">
+                    <article class="account-detail-card">
+                        <span class="account-detail-icon">♙</span>
+                        <div><small>Nombre de usuario</small><strong data-account-username>...</strong></div>
+                    </article>
+                    <article class="account-detail-card">
+                        <span class="account-detail-icon">✉</span>
+                        <div><small>Correo electrónico</small><strong id="account-email">No agregado</strong></div>
+                    </article>
+                    <article class="account-detail-card">
+                        <span class="account-detail-icon">◷</span>
+                        <div><small>Miembro desde</small><strong id="account-member-since">Cuenta de prueba</strong></div>
+                    </article>
+                    <article class="account-detail-card">
+                        <span class="account-detail-icon">⚔</span>
+                        <div><small>Personaje principal</small><strong>Sin personaje</strong></div>
+                    </article>
+                </div>
+                <div class="account-notice">
+                    <strong>¡Tu aventura comienza aquí!</strong>
+                    <span>Descarga el cliente y crea tu primer personaje para empezar a jugar.</span>
+                    <a class="btn btn-primary" href="descargas.html">Ir a descargas</a>
+                </div>
+            </section>
+
+            <section class="account-panel tab-content" id="account-profile">
+                <div class="account-panel-heading">
+                    <div><span class="account-kicker">INFORMACIÓN PERSONAL</span><h2>Mi perfil</h2></div>
+                    <span class="account-private">◇ Privado</span>
+                </div>
+                <div class="account-profile-summary">
+                    <article class="account-detail-card">
+                        <span class="account-detail-icon">♙</span>
+                        <div><small>Usuario</small><strong data-account-username>...</strong></div>
+                    </article>
+                    <article class="account-detail-card">
+                        <span class="account-detail-icon">◷</span>
+                        <div><small>Miembro desde</small><strong id="profile-member-since">Cuenta de prueba</strong></div>
+                    </article>
+                </div>
+
+                <h3 class="account-subsection-title">Datos personales</h3>
+                <div class="profile-edit-list">
+                    <article class="profile-field-card">
+                        <span class="account-detail-icon">◎</span>
+                        <div class="profile-field-copy">
+                            <small>País</small>
+                            <strong id="profile-country-value">Sin especificar</strong>
+                            <span>Elige el país que aparecerá en tu perfil.</span>
+                        </div>
+                        <button class="profile-action-btn" type="button" data-open-editor="country" aria-expanded="false">Editar</button>
+                        <form class="profile-edit-form" id="profile-country-form" data-profile-form="country" hidden>
+                            <label for="profile-country-input">País</label>
+                            <select id="profile-country-input" name="country" required>
+                                <option value="">Selecciona tu país</option>
+                                <option>Argentina</option>
+                                <option>Bolivia</option>
+                                <option>Chile</option>
+                                <option>Colombia</option>
+                                <option>Ecuador</option>
+                                <option>España</option>
+                                <option>México</option>
+                                <option>Perú</option>
+                                <option>Uruguay</option>
+                                <option>Venezuela</option>
+                                <option>Otro</option>
+                            </select>
+                            <div class="profile-edit-actions">
+                                <button class="btn btn-primary" type="submit">Guardar</button>
+                                <button class="btn btn-outline" type="button" data-cancel-editor="country">Cancelar</button>
+                            </div>
+                        </form>
+                    </article>
+
+                    <article class="profile-field-card">
+                        <span class="account-detail-icon">⚥</span>
+                        <div class="profile-field-copy">
+                            <small>Género</small>
+                            <strong id="profile-gender-value">Sin especificar</strong>
+                            <span>Este dato es opcional y solo aparece en tu perfil.</span>
+                        </div>
+                        <button class="profile-action-btn" type="button" data-open-editor="gender" aria-expanded="false">Editar</button>
+                        <form class="profile-edit-form" id="profile-gender-form" data-profile-form="gender" hidden>
+                            <label for="profile-gender-input">Género</label>
+                            <select id="profile-gender-input" name="gender" required>
+                                <option value="">Selecciona una opción</option>
+                                <option>Hombre</option>
+                                <option>Mujer</option>
+                                <option>Otro</option>
+                                <option>Prefiero no decirlo</option>
+                            </select>
+                            <div class="profile-edit-actions">
+                                <button class="btn btn-primary" type="submit">Guardar</button>
+                                <button class="btn btn-outline" type="button" data-cancel-editor="gender">Cancelar</button>
+                            </div>
+                        </form>
+                    </article>
+                </div>
+
+                <h3 class="account-subsection-title">Datos de contacto</h3>
+                <div class="profile-edit-list">
+                    <article class="profile-field-card">
+                        <span class="account-detail-icon">✉</span>
+                        <div class="profile-field-copy">
+                            <small>Correo electrónico</small>
+                            <strong id="profile-email">Oculto por privacidad</strong>
+                            <span>Visible únicamente para ti.</span>
+                        </div>
+                        <button class="profile-action-btn" id="toggle-email-visibility" type="button" aria-pressed="false">Mostrar</button>
+                    </article>
+
+                    <article class="profile-field-card">
+                        <span class="account-detail-icon">☎</span>
+                        <div class="profile-field-copy">
+                            <small>Teléfono</small>
+                            <strong id="profile-phone-value">Sin agregar</strong>
+                            <span>Dato de contacto opcional y privado.</span>
+                        </div>
+                        <button class="profile-action-btn" type="button" data-open-editor="phone" aria-expanded="false">Agregar</button>
+                        <form class="profile-edit-form" id="profile-phone-form" data-profile-form="phone" hidden>
+                            <label for="profile-phone-input">Teléfono</label>
+                            <input id="profile-phone-input" name="phone" type="tel" maxlength="24" autocomplete="tel" placeholder="Ej. +57 300 123 4567">
+                            <div class="profile-edit-actions">
+                                <button class="btn btn-primary" type="submit">Guardar</button>
+                                <button class="btn btn-outline" type="button" data-cancel-editor="phone">Cancelar</button>
+                            </div>
+                        </form>
+                    </article>
+                </div>
+                <p class="account-save-status" id="profile-save-status" aria-live="polite" hidden></p>
+                <p class="account-footnote">Los cambios se guardan en este navegador para esta demostración.</p>
+            </section>
+
+            <section class="account-panel tab-content" id="account-membership">
+                <div class="account-panel-heading">
+                    <div><span class="account-kicker">BENEFICIOS</span><h2>Membresía</h2></div>
+                    <span class="account-private">Plan Normal</span>
+                </div>
+                <div class="account-empty-state">
+                    <span>♕</span>
+                    <h3>Plan Normal</h3>
+                    <p>Tu cuenta está lista para jugar. Los beneficios adicionales aparecerán aquí cuando estén disponibles.</p>
+                </div>
+            </section>
+
+            <section class="account-panel tab-content" id="account-purchases">
+                <div class="account-panel-heading">
+                    <div><span class="account-kicker">ACTIVIDAD</span><h2>Movimientos y compras</h2></div>
+                </div>
+                <div class="account-empty-state">
+                    <span>▤</span>
+                    <h3>Aún no hay movimientos</h3>
+                    <p>Cuando realices una compra o recibas Credits, la actividad se mostrará en esta sección.</p>
+                </div>
+            </section>
+
+            <section class="account-panel tab-content" id="account-security">
+                <div class="account-panel-heading">
+                    <div><span class="account-kicker">PROTECCIÓN</span><h2>Seguridad de la cuenta</h2></div>
+                </div>
+                <div class="account-security-note">
+                    <strong>Cuenta de demostración</strong>
+                    <p>Esta página es una maqueta local. No uses contraseñas reales ni información personal; los datos de prueba se guardan en el navegador.</p>
+                </div>
+            </section>
+        </section>
+
+        <aside class="account-rail">
+            <section class="account-rail-card">
+                <h2><span>◉</span> Estado del servidor</h2>
+                <div class="account-server-status"><span></span> En línea</div>
+                <div class="account-rail-row"><span>Temporada</span><strong>Season 21</strong></div>
+                <div class="account-rail-row"><span>Experiencia</span><strong>2000x</strong></div>
+                <div class="account-rail-row"><span>Drop</span><strong>50%</strong></div>
+            </section>
+            <section class="account-rail-card">
+                <h2>Accesos rápidos</h2>
+                <a class="account-quick-link" href="ranking.html">Ver ranking <span>→</span></a>
+                <a class="account-quick-link" href="eventos.html">Próximos eventos <span>→</span></a>
+                <a class="account-quick-link" href="comunidad.html">Comunidad y soporte <span>→</span></a>
+            </section>
+            <section class="account-rail-card account-help-card">
+                <span class="account-help-mark">?</span>
+                <h2>¿Necesitas ayuda?</h2>
+                <p>Visita la comunidad para encontrar soporte y guías.</p>
+                <a href="comunidad.html">Ir a comunidad</a>
+            </section>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2026 Zupreme Mu — Todos los derechos reservados. Mu Online es propiedad de Webzen Inc.</p>
+        <div class="footer-links">
+            <a href="#">Términos de Servicio</a> ·
+            <a href="#">Política de Privacidad</a> ·
+            <a href="comunidad.html">Soporte</a>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

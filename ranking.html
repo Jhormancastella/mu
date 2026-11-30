@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking | Zupreme Mu Season 21</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= ENCABEZADO ================= -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Zupreme S21</a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                    <li><a href="ranking.html">Ranking</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="descargas.html">Descargas</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <span class="server-time" id="server-time">--:--:--</span>
+                <button class="btn btn-outline" id="btn-login">Iniciar Sesión</button>
+                <button class="btn btn-primary">Jugar Ahora</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO RANKING ================= -->
+    <section class="hero" style="text-align: left; max-width: 1280px;">
+        <h1 style="text-align: left;"> Rankings del Servidor</h1>
+        <p style="text-align: left; margin-bottom: 0;">Consulta los mejores jugadores, clanes y duelistas de la Temporada 21.</p>
+    </section>
+
+    <!-- ================= RANKING TABS ================= -->
+    <div class="main-grid" style="grid-template-columns: 1fr; max-width: 1280px;">
+        <div>
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>Rankings</h2>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="resets">🏆 Resets</button>
+                    <button class="tab-btn" data-tab="clans">🏰 Clanes</button>
+                    <button class="tab-btn" data-tab="duelists">⚔️ Duelistas</button>
+                    <button class="tab-btn" data-tab="pk">☠️ PK</button>
+                    <button class="tab-btn" data-tab="master">🎓 Master Level</button>
+                </div>
+
+                <!-- Tab: Resets -->
+                <div class="tab-content active" id="resets">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Jugador</th>
+                                <th>Clase</th>
+                                <th>Resets</th>
+                                <th>Master Level</th>
+                                <th>Guild</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="rank-num rank-1">1</span></td>
+                                <td>CRISTAL</td>
+                                <td>Dark Wizard</td>
+                                <td>2,857</td>
+                                <td>450</td>
+                                <td>IMPERIO</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num rank-2">2</span></td>
+                                <td>xkayx</td>
+                                <td>Soul Master</td>
+                                <td>2,350</td>
+                                <td>432</td>
+                                <td>IMFI</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num rank-3">3</span></td>
+                                <td>†»ARIEL«†</td>
+                                <td>Blade Knight</td>
+                                <td>2,173</td>
+                                <td>418</td>
+                                <td>HOLLAND</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">4</span></td>
+                                <td>DarkEduard</td>
+                                <td>Magic Gladiator</td>
+                                <td>1,987</td>
+                                <td>405</td>
+                                <td>IMFI</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">5</span></td>
+                                <td>polars</td>
+                                <td>Dark Lord</td>
+                                <td>1,845</td>
+                                <td>398</td>
+                                <td>IMPERIO</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">6</span></td>
+                                <td>ElfMaster</td>
+                                <td>Muse Elf</td>
+                                <td>1,723</td>
+                                <td>387</td>
+                                <td>HOLLAND</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">7</span></td>
+                                <td>BK_Tank</td>
+                                <td>Blade Knight</td>
+                                <td>1,654</td>
+                                <td>372</td>
+                                <td>IMFI</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">8</span></td>
+                                <td>SoulReaper</td>
+                                <td>Soul Master</td>
+                                <td>1,543</td>
+                                <td>365</td>
+                                <td>IMPERIO</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">9</span></td>
+                                <td>DarkSoul</td>
+                                <td>Dark Wizard</td>
+                                <td>1,432</td>
+                                <td>358</td>
+                                <td>HOLLAND</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">10</span></td>
+                                <td>GrandMaster</td>
+                                <td>Magic Gladiator</td>
+                                <td>1,321</td>
+                                <td>342</td>
+                                <td>IMPERIO</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Tab: Clanes -->
+                <div class="tab-content" id="clans">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Clan</th>
+                                <th>Master</th>
+                                <th>Miembros</th>
+                                <th>Puntos</th>
+                                <th>Castle Siege</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="rank-num rank-1">1</span></td>
+                                <td>⚑ IMPERIO</td>
+                                <td>CRISTAL</td>
+                                <td>48/50</td>
+                                <td>12,450</td>
+                                <td><span style="color: var(--status-online);">Defendiendo</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num rank-2">2</span></td>
+                                <td>⚑ IMFI</td>
+                                <td>xkayx</td>
+                                <td>45/50</td>
+                                <td>11,230</td>
+                                <td><span style="color: var(--status-danger);">Atacando</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num rank-3">3</span></td>
+                                <td>⚑ HOLLAND</td>
+                                <td>†»ARIEL«†</td>
+                                <td>42/50</td>
+                                <td>9,870</td>
+                                <td><span style="color: var(--text-muted);">Neutral</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">4</span></td>
+                                <td>⚑ LEGENDS</td>
+                                <td>DarkEduard</td>
+                                <td>38/50</td>
+                                <td>7,650</td>
+                                <td><span style="color: var(--text-muted);">Neutral</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">5</span></td>
+                                <td>⚑ ELITE</td>
+                                <td>polars</td>
+                                <td>35/50</td>
+                                <td>6,420</td>
+                                <td><span style="color: var(--text-muted);">Neutral</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">6</span></td>
+                                <td>⚑ WARRIORS</td>
+                                <td>ElfMaster</td>
+                                <td>32/50</td>
+                                <td>5,180</td>
+                                <td><span style="color: var(--text-muted);">Neutral</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">7</span></td>
+                                <td>⚑ GUARDIANS</td>
+                                <td>BK_Tank</td>
+                                <td>30/50</td>
+                                <td>4,320</td>
+                                <td><span style="color: var(--text-muted);">Neutral</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">8</span></td>
+                                <td>⚑ PHOENIX</td>
+                                <td>SoulReaper</td>
+                                <td>28/50</td>
+                                <td>3,890</td>
+                                <td><span style="color: var(--text-muted);">Neutral</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted);">🏰 Castle Siege: Próximo - Sábado 20:00 GMT-5 | Actual: IMPERIO defendiendo</p>
+                </div>
+
+                <!-- Tab: Duelistas -->
+                <div class="tab-content" id="duelists">
+                    <div class="duel-box" style="padding: 1.2rem; margin-bottom: 0.8rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span class="rank-num rank-1" style="width: 40px; height: 40px; line-height: 40px; font-size: 1rem;">1</span>
+                            <div>
+                                <div style="font-weight: 700; font-size: 1.1rem;">polars</div>
+                                <div style="color: var(--text-muted); font-size: 0.85rem;">Dark Lord • Guild: IMPERIO</div>
+                            </div>
+                        </div>
+                        <span class="duel-score" style="font-size: 1.1rem; padding: 0.4rem 1rem;">8 Victorias / 0 Derrotas</span>
+                    </div>
+                    <div class="duel-box" style="padding: 1.2rem; margin-bottom: 0.8rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span class="rank-num rank-2" style="width: 40px; height: 40px; line-height: 40px; font-size: 1rem;">2</span>
+                            <div>
+                                <div style="font-weight: 700; font-size: 1.1rem;">HITLER</div>
+                                <div style="color: var(--text-muted); font-size: 0.85rem;">Blade Knight • Guild: IMFI</div>
+                            </div>
+                        </div>
+                        <span class="duel-score" style="font-size: 1.1rem; padding: 0.4rem 1rem;">4 Victorias / 1 Derrota</span>
+                    </div>
+                    <div class="duel-box" style="padding: 1.2rem; margin-bottom: 0.8rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span class="rank-num rank-3" style="width: 40px; height: 40px; line-height: 40px; font-size: 1rem;">3</span>
+                            <div>
+                                <div style="font-weight: 700; font-size: 1.1rem;">DarkGuison</div>
+                                <div style="color: var(--text-muted); font-size: 0.85rem;">Soul Master • Guild: HOLLAND</div>
+                            </div>
+                        </div>
+                        <span class="duel-score" style="font-size: 1.1rem; padding: 0.4rem 1rem;">2 Victorias / 2 Derrotas</span>
+                    </div>
+                    <div class="duel-box" style="padding: 1.2rem; margin-bottom: 0.8rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span class="rank-num" style="width: 40px; height: 40px; line-height: 40px; font-size: 1rem;">4</span>
+                            <div>
+                                <div style="font-weight: 700; font-size: 1.1rem;">ElfMaster</div>
+                                <div style="color: var(--text-muted); font-size: 0.85rem;">Muse Elf • Guild: HOLLAND</div>
+                            </div>
+                        </div>
+                        <span class="duel-score" style="font-size: 1.1rem; padding: 0.4rem 1rem;">2 Victorias / 3 Derrotas</span>
+                    </div>
+                    <div class="duel-box" style="padding: 1.2rem; margin-bottom: 0.8rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <span class="rank-num" style="width: 40px; height: 40px; line-height: 40px; font-size: 1rem;">5</span>
+                            <div>
+                                <div style="font-weight: 700; font-size: 1.1rem;">BK_Tank</div>
+                                <div style="color: var(--text-muted); font-size: 0.85rem;">Blade Knight • Guild: IMFI</div>
+                            </div>
+                        </div>
+                        <span class="duel-score" style="font-size: 1.1rem; padding: 0.4rem 1rem;">1 Victoria / 2 Derrotas</span>
+                    </div>
+                </div>
+
+                <!-- Tab: PK -->
+                <div class="tab-content" id="pk">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Jugador</th>
+                                <th>Clase</th>
+                                <th>PK Count</th>
+                                <th>Guild</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="rank-num rank-1">1</span></td>
+                                <td>PK_Master</td>
+                                <td>Blade Knight</td>
+                                <td>1,234</td>
+                                <td>IMFI</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num rank-2">2</span></td>
+                                <td>BloodHunter</td>
+                                <td>Dark Wizard</td>
+                                <td>987</td>
+                                <td>HOLLAND</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num rank-3">3</span></td>
+                                <td>DeathBringer</td>
+                                <td>Soul Master</td>
+                                <td>856</td>
+                                <td>IMPERIO</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">4</span></td>
+                                <td>ShadowKiller</td>
+                                <td>Magic Gladiator</td>
+                                <td>723</td>
+                                <td>LEGENDS</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">5</span></td>
+                                <td>GrimReaper</td>
+                                <td>Dark Lord</td>
+                                <td>654</td>
+                                <td>ELITE</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Tab: Master Level -->
+                <div class="tab-content" id="master">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Jugador</th>
+                                <th>Clase</th>
+                                <th>Master Level</th>
+                                <th>Puntos ML</th>
+                                <th>Guild</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="rank-num rank-1">1</span></td>
+                                <td>CRISTAL</td>
+                                <td>Dark Wizard</td>
+                                <td>450</td>
+                                <td>2,145,000</td>
+                                <td>IMPERIO</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num rank-2">2</span></td>
+                                <td>xkayx</td>
+                                <td>Soul Master</td>
+                                <td>432</td>
+                                <td>1,987,000</td>
+                                <td>IMFI</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num rank-3">3</span></td>
+                                <td>†»ARIEL«†</td>
+                                <td>Blade Knight</td>
+                                <td>418</td>
+                                <td>1,876,000</td>
+                                <td>HOLLAND</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">4</span></td>
+                                <td>DarkEduard</td>
+                                <td>Magic Gladiator</td>
+                                <td>405</td>
+                                <td>1,734,000</td>
+                                <td>IMFI</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-num">5</span></td>
+                                <td>polars</td>
+                                <td>Dark Lord</td>
+                                <td>398</td>
+                                <td>1,654,000</td>
+                                <td>IMPERIO</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL INICIO DE SESIÓN ================= -->
+    <div class="modal-overlay" id="modal-login">
+        <div class="modal">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem; color: var(--accent-gold); text-align: center;">Iniciar Sesión</h2>
+            
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="login-username">Usuario / Correo</label>
+                    <input type="text" id="login-username" name="username" placeholder="Tu nombre de usuario" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" name="password" placeholder="Tu contraseña" required autocomplete="current-password">
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Ingresar</button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                ¿No tienes cuenta? <a href="registro.html" style="color: var(--accent-gold);">Regístrate aquí</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer>
+        <p>© 2026 Zupreme Mu — Todos los derechos reservados. Mu Online es propiedad de Webzen Inc.</p>
+        <div class="footer-links">
+            <a href="#">Términos de Servicio</a> · 
+            <a href="#">Política de Privacidad</a> · 
+            <a href="#">Soporte</a>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | Zupreme Mu Season 21</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= ENCABEZADO ================= -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Zupreme S21</a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                    <li><a href="ranking.html">Ranking</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="descargas.html">Descargas</a></li>
+                    <li><a href="comunidad.html">Comunidad</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <span class="server-time" id="server-time">--:--:--</span>
+                <a href="index.html" class="btn btn-outline">← Volver</a>
+                <button class="btn btn-primary" id="btn-login">Iniciar Sesión</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= INTRODUCCIÓN DE REGISTRO ================= -->
+    <section class="register-intro" aria-labelledby="register-title">
+        <h1 id="register-title">Únete a la aventura</h1>
+        <p>Regístrate en Zupreme Mu Season 21 y empieza a jugar.</p>
+    </section>
+
+    <!-- ================= FORMULARIO DE REGISTRO ================= -->
+    <div class="main-grid register-layout" style="grid-template-columns: 1fr; max-width: 500px;">
+        <div>
+            <div class="panel">
+                <form id="register-form" novalidate>
+                    <div class="form-group">
+                        <label for="reg-username">Usuario</label>
+                        <input type="text" id="reg-username" name="username" placeholder="Tu nombre de usuario" required minlength="4" maxlength="16" pattern="[a-zA-Z0-9_]+" autocomplete="username">
+                        <small class="form-hint">4-16 caracteres, solo letras, números y _</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-email">Correo Electrónico</label>
+                        <input type="email" id="reg-email" name="email" placeholder="tu@email.com" required autocomplete="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-password">Contraseña</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="reg-password" name="password" placeholder="Mínimo 8 caracteres" required minlength="8" maxlength="32" autocomplete="new-password">
+                            <button type="button" class="password-toggle" aria-label="Mostrar/ocultar contraseña">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                    <circle cx="12" cy="12" r="3"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="password-strength" id="password-strength">
+                            <div class="strength-bar"><span></span></div>
+                            <small class="strength-text">Mínimo 8 caracteres</small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-confirm">Confirmar Contraseña</label>
+                        <input type="password" id="reg-confirm" name="confirm" placeholder="Repite tu contraseña" required autocomplete="new-password">
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display: flex; align-items: flex-start; gap: 0.5rem; cursor: pointer;">
+                            <input type="checkbox" id="reg-terms" name="terms" required style="margin-top: 0.25rem; width: 18px; height: 18px; accent-color: var(--accent-gold);">
+                            <span style="font-size: 0.85rem; color: var(--text-muted);">
+                                Acepto los <a href="#" style="color: var(--accent-gold);">Términos de Servicio</a> y la <a href="#" style="color: var(--accent-gold);">Política de Privacidad</a>
+                            </span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 0.5rem;">
+                        <span class="btn-text">Registrarme</span>
+                        <span class="btn-loading" style="display: none;">
+                            <svg class="spinner" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" stroke-opacity="0.25"/>
+                                <path d="M12 2a10 10 0 0 1 10 10" stroke-linecap="round"/>
+                            </svg>
+                            Registrando...
+                        </span>
+                    </button>
+
+                    <p style="text-align: center; margin-top: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                        ¿Ya tienes cuenta? <a href="index.html#modal-login" style="color: var(--accent-gold);">Inicia Sesión</a>
+                    </p>
+                </form>
+            </div>
+
+            <!-- Beneficios -->
+            <div class="panel" style="margin-top: 1.5rem;">
+                <h3 style="color: var(--accent-gold); margin-bottom: 1rem; text-align: center;">✨ Beneficios de Registrarse</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.75rem; text-align: center;">
+                    <div class="rate-card" style="padding: 1rem;">
+                        <div style="font-size: 1.5rem;">🎁</div>
+                        <div style="font-weight: 600; margin-top: 0.5rem;">Starter Pack</div>
+                        <small style="color: var(--text-muted);">Items de bienvenida</small>
+                    </div>
+                    <div class="rate-card" style="padding: 1rem;">
+                        <div style="font-size: 1.5rem;">💰</div>
+                        <div style="font-weight: 600; margin-top: 0.5rem;">1,000 Credits</div>
+                        <small style="color: var(--text-muted);">Para la tienda</small>
+                    </div>
+                    <div class="rate-card" style="padding: 1rem;">
+                        <div style="font-size: 1.5rem;">⚡</div>
+                        <div style="font-weight: 600; margin-top: 0.5rem;">EXP x2</div>
+                        <small style="color: var(--text-muted);">Primeros 7 días</small>
+                    </div>
+                    <div class="rate-card" style="padding: 1rem;">
+                        <div style="font-size: 1.5rem;">🛡️</div>
+                        <div style="font-weight: 600; margin-top: 0.5rem;">Protección</div>
+                        <small style="color: var(--text-muted);">Anti-hack incluido</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL INICIO DE SESIÓN ================= -->
+    <div class="modal-overlay" id="modal-login">
+        <div class="modal">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem; color: var(--accent-gold); text-align: center;">Iniciar Sesión</h2>
+            
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="login-username">Usuario / Correo</label>
+                    <input type="text" id="login-username" name="username" placeholder="Tu nombre de usuario" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" name="password" placeholder="Tu contraseña" required autocomplete="current-password">
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Ingresar</button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+                ¿No tienes cuenta? <a href="#" onclick="document.getElementById('modal-login').classList.remove('open');" style="color: var(--accent-gold);">Ya estoy registrado</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer>
+        <p>© 2026 Zupreme Mu — Todos los derechos reservados. Mu Online es propiedad de Webzen Inc.</p>
+        <div class="footer-links">
+            <a href="#">Términos de Servicio</a> · 
+            <a href="#">Política de Privacidad</a> · 
+            <a href="#">Soporte</a>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+    <script>
+        // ================= REGISTRO FORM =================
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('register-form');
+            const passwordInput = document.getElementById('reg-password');
+            const confirmInput = document.getElementById('reg-confirm');
+            const toggleBtn = document.querySelector('.password-toggle');
+            const strengthBar = document.querySelector('.strength-bar span');
+            const strengthText = document.querySelector('.strength-text');
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const btnText = submitBtn.querySelector('.btn-text');
+            const btnLoading = submitBtn.querySelector('.btn-loading');
+
+            // Toggle password visibility
+            if (toggleBtn) {
+                toggleBtn.addEventListener('click', () => {
+                    const type = passwordInput.type === 'password' ? 'text' : 'password';
+                    passwordInput.type = type;
+                    toggleBtn.innerHTML = type === 'password' 
+                        ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>'
+                        : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>';
+                });
+            }
+
+            // Password strength meter
+            function checkPasswordStrength(password) {
+                let score = 0;
+                let feedback = [];
+                
+                if (password.length >= 8) score += 25; else feedback.push('mín 8 chars');
+                if (/[A-Z]/.test(password)) score += 25; else feedback.push('mayúscula');
+                if (/[a-z]/.test(password)) score += 25; else feedback.push('minúscula');
+                if (/[0-9]/.test(password)) score += 15; else feedback.push('número');
+                if (/[^A-Za-z0-9]/.test(password)) score += 10; else feedback.push('símbolo');
+
+                return { score: Math.min(score, 100), feedback };
+            }
+
+            passwordInput.addEventListener('input', () => {
+                const { score, feedback } = checkPasswordStrength(passwordInput.value);
+                strengthBar.style.width = score + '%';
+                
+                if (score < 30) {
+                    strengthBar.style.background = 'var(--status-danger)';
+                    strengthText.textContent = 'Débil: ' + feedback.join(', ');
+                    strengthText.style.color = 'var(--status-danger)';
+                } else if (score < 60) {
+                    strengthBar.style.background = '#f59e0b';
+                    strengthText.textContent = 'Media: ' + feedback.join(', ');
+                    strengthText.style.color = '#f59e0b';
+                } else if (score < 85) {
+                    strengthBar.style.background = '#3b82f6';
+                    strengthText.textContent = 'Fuerte';
+                    strengthText.style.color = '#3b82f6';
+                } else {
+                    strengthBar.style.background = 'var(--status-online)';
+                    strengthText.textContent = 'Muy fuerte';
+                    strengthText.style.color = 'var(--status-online)';
+                }
+
+                // Real-time confirm validation
+                if (confirmInput.value) {
+                    validateConfirm();
+                }
+            });
+
+            function validateConfirm() {
+                if (confirmInput.value && passwordInput.value !== confirmInput.value) {
+                    confirmInput.setCustomValidity('Las contraseñas no coinciden');
+                    confirmInput.style.borderColor = 'var(--status-danger)';
+                } else {
+                    confirmInput.setCustomValidity('');
+                    confirmInput.style.borderColor = '';
+                }
+            }
+
+            confirmInput.addEventListener('input', validateConfirm);
+
+            // Form submission
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                validateConfirm();
+                if (!form.checkValidity()) {
+                    form.reportValidity();
+                    return;
+                }
+
+                // Show loading
+                submitBtn.disabled = true;
+                btnText.style.display = 'none';
+                btnLoading.style.display = 'inline-flex';
+
+                // Simulate API call
+                await new Promise(r => setTimeout(r, 1500));
+
+                // Get form data
+                const formData = new FormData(form);
+                const userData = {
+                    username: formData.get('username').trim(),
+                    email: formData.get('email').trim().toLowerCase(),
+                    password: formData.get('password'), // In real app: hash server-side
+                    createdAt: new Date().toISOString(),
+                    lastLogin: null,
+                    isActive: true
+                };
+
+                // Save to localStorage (simulating backend)
+                const users = JSON.parse(localStorage.getItem('zupreme_users') || '[]');
+                
+                // Check if username/email exists
+                if (users.some(u => u.username.toLowerCase() === userData.username.toLowerCase())) {
+                    showError('Este usuario ya está registrado');
+                    return;
+                }
+                if (users.some(u => u.email === userData.email)) {
+                    showError('Este email ya está registrado');
+                    return;
+                }
+
+                users.push(userData);
+                localStorage.setItem('zupreme_users', JSON.stringify(users));
+
+                // Auto-login: save session
+                const session = {
+                    username: userData.username,
+                    email: userData.email,
+                    createdAt: userData.createdAt,
+                    loginTime: new Date().toISOString()
+                };
+                localStorage.setItem('zupreme_session', JSON.stringify(session));
+
+                // Success
+                btnLoading.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> ¡Cuenta creada!';
+                btnLoading.style.background = 'var(--status-online)';
+                
+                setTimeout(() => {
+                    showSuccess('¡Registro exitoso! Bienvenido a Zupreme Mu.');
+                    setTimeout(() => window.location.href = 'perfil.html', 1500);
+                }, 800);
+            });
+
+            function showError(message) {
+                btnLoading.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg> ${message}`;
+                btnLoading.style.background = 'var(--status-danger)';
+                submitBtn.disabled = false;
+                btnText.style.display = 'inline';
+                btnLoading.style.display = 'none';
+            }
+
+            function showSuccess(message) {
+                const toast = document.createElement('div');
+                toast.style.cssText = `
+                    position: fixed; top: 20px; right: 20px; z-index: 1000;
+                    background: var(--bg-panel); border: 1px solid var(--status-online);
+                    padding: 1rem 1.5rem; border-radius: 8px; color: var(--status-online);
+                    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.3);
+                    animation: slideIn 0.3s ease;
+                `;
+                toast.innerHTML = `<strong>✓</strong> ${message}`;
+                document.body.appendChild(toast);
+                setTimeout(() => { toast.style.animation = 'slideOut 0.3s ease'; setTimeout(() => toast.remove(), 300); }, 3000);
+            }
+
+            // Input validation styling
+            form.querySelectorAll('input, select').forEach(input => {
+                input.addEventListener('invalid', () => {
+                    input.style.borderColor = 'var(--status-danger)';
+                });
+                input.addEventListener('input', () => {
+                    if (input.checkValidity()) {
+                        input.style.borderColor = 'var(--status-online)';
+                    }
+                });
+                input.addEventListener('blur', () => {
+                    if (!input.value) input.style.borderColor = '';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
